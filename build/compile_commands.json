@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/sheband/lab4-part1/build",
+  "command": "/usr/bin/clang++   -g -std=gnu++17 -o CMakeFiles/app.dir/main.cpp.o -c /Users/sheband/lab4-part1/main.cpp",
+  "file": "/Users/sheband/lab4-part1/main.cpp",
+  "output": "CMakeFiles/app.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/sheband/lab4-part1/build",
+  "command": "/usr/bin/clang++   -g -std=gnu++17 -o CMakeFiles/app.dir/method.cpp.o -c /Users/sheband/lab4-part1/method.cpp",
+  "file": "/Users/sheband/lab4-part1/method.cpp",
+  "output": "CMakeFiles/app.dir/method.cpp.o"
+}
+]

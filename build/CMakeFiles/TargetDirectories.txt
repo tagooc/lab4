@@ -1,0 +1,3 @@
+/Users/sheband/lab4-part1/build/CMakeFiles/app.dir
+/Users/sheband/lab4-part1/build/CMakeFiles/edit_cache.dir
+/Users/sheband/lab4-part1/build/CMakeFiles/rebuild_cache.dir
